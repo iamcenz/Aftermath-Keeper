@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://4yd6k88lfp08"]
+
+[ext_resource type="Script" uid="uid://47jm54agrxvv" path="res://scripts/gold_pickup.gd" id="1_5koid"]
+[ext_resource type="Texture2D" uid="uid://dotia6duu037o" path="res://art/objects/single_gold.png" id="2_qampq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tvk5f"]
+radius = 8.0
+
+[node name="GoldPickup" type="Area2D"]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_5koid")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_qampq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_tvk5f")
