@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=4 uid="uid://dor4fh8fn0l8c"]
+[gd_scene load_steps=28 format=4 uid="uid://dor4fh8fn0l8c"]
 
 [ext_resource type="Texture2D" uid="uid://beanvlg3f0r8s" path="res://art/tilesets/walls_floor.png" id="1_e031j"]
 [ext_resource type="Texture2D" uid="uid://dh5tkyhcne2m1" path="res://art/tilesets/decorative_cracks_coasts_animation.png" id="2_tfgmq"]
@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://dw620qlhib381" path="res://scenes/player.tscn" id="12_tfgmq"]
 [ext_resource type="PackedScene" uid="uid://4yd6k88lfp08" path="res://scenes/GoldPickup.tscn" id="13_a4iv5"]
 [ext_resource type="Script" uid="uid://bxg4hw8qssw40" path="res://scripts/run_manager.gd" id="14_aykuv"]
+[ext_resource type="PackedScene" uid="uid://dj5ntah8lsx2i" path="res://scenes/mobs/Slime1.tscn" id="14_n6utx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k0cf5"]
 texture = ExtResource("1_e031j")
@@ -3344,6 +3345,15 @@ position = Vector2(30, -69)
 
 [node name="GoldPickup2" parent="World" instance=ExtResource("13_a4iv5")]
 position = Vector2(287, 84)
+
+[node name="Slime1" parent="World" instance=ExtResource("14_n6utx")]
+position = Vector2(185, -69)
+
+[node name="Slime2" parent="World" instance=ExtResource("14_n6utx")]
+position = Vector2(144, 24)
+
+[node name="Slime3" parent="World" instance=ExtResource("14_n6utx")]
+position = Vector2(70, 97)
 
 [node name="RunManager" type="Node" parent="." groups=["run_manager"]]
 script = ExtResource("14_aykuv")
